@@ -5,6 +5,7 @@
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/text-tool-discord) · [⬇️ Download / تحميل](https://ahmadds.qzz.io/files/Level_2025.zip)
 
 **Version:** 1.0.0  
+**Language:** JavaScript  
 `JavaScript` `Node.js` `Discord` `Tool` `Discord Tools` `Text`
 
 ## 🚀 Setup
